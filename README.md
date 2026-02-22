@@ -1,0 +1,2 @@
+# MERIT
+Ethical ai use
